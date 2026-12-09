@@ -67,7 +67,7 @@
     async function loadModel() {
       // Load the glTF model from Cesium ion.
       //Ids - Plane: 6246622, Tank: 6246631, Skeleton: 6246638
-      const airplaneUri = await Cesium.IonResource.fromAssetId(6246622); 
+      const airplaneUri = await Cesium.IonResource.fromAssetId(6246631); 
       const airplaneEntity = viewer.entities.add({
         availability: new Cesium.TimeIntervalCollection([ new Cesium.TimeInterval({ start: start, stop: stop }) ]),
         position: positionProperty,
